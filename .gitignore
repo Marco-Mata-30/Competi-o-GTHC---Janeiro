@@ -1,0 +1,9 @@
+# Ignora todos os arquivos e pastas
+/*
+
+# Abre exceção para o próprio .gitignore
+!.gitignore
+
+# Abre exceção para as pastas que você quer subir
+!Bases para o kaggle/
+!Minha resolução/
